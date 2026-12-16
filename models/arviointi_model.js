@@ -10,7 +10,7 @@ const arviointi = {
   add: function(arviointi, callback) {
     return db.query(
       'insert into arviointi (idOpintojakso,idOpiskelija,Arvosana) values(?,?,?)',
-      [arviointi.idOpintojakso, arviointi.idOpiskelija, arviointi.Arvosana], // idArviointi & pvm ei tarvitse inserttiä
+      [arviointi.idOpintojakso, arviointi.idOpiskelija, arviointi.Arvosana], // idArviointi & pvm ei tarvitse inserttaa mitään
       callback
     );
   },
